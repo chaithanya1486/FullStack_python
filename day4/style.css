@@ -95,3 +95,87 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+*{
+    box-sizing: border-box;
+}
+
+main{
+    max-width:1000px;
+    width:90%;
+    margin:30px auto;
+    padding:20px;
+}
+
+section,article{
+    background-color:white;
+    padding:25px;
+    margin-bottom:25px;
+    border:1px solid #e2e8f0;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.8);
+}
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Navigation links */
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: #38bdf8;
+    text-decoration: underline;
+}
+
+/* Profile image */
+img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 15px auto;
+}
+
+/* Table spacing */
+table {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Form controls */
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding: 25px;
+}
